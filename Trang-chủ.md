@@ -3,7 +3,7 @@
 ## Giới Thiệu
 Register to Learn English là 1 ứng dụng Android app dạng đơn giản. Ứng dụng này có chức năng: Trợ giúp Học viên đăng ký học 1 khóa tiếng anh và 1 gia sư phù hợp với nhu cầu của người học.
 
-![RTLE](http://i477.photobucket.com/albums/rr132/trungepu/ui-main_zpshhrv3t42.jpg)
+<br/> ![Giao diện RTLE](http://i477.photobucket.com/albums/rr132/trungepu/ui-main_zpshhrv3t42.jpg)
 
 ##Mục tiêu
 Sau khi viết xong ứng dụng Register to Learn English, tôi đã:
