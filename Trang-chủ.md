@@ -20,6 +20,12 @@ Sau khi viết xong ứng dụng Register to Learn English, tôi đã:
 + Học và sử dụng được ngôn ngũ Java cơ bản
 + Viết được 1 ứng dụng Android ở mức cơ bản
 
+##Môi trường phát triển:
++ Android Studio
++ Công cụ Git
++ Máy Samsung Glaxy S3
++ Hệ điều hành Android v4.3
+
 ##Thông tin tác giả:
 + Tên: Nguyễn Trần Trung
 + Lớp: B12-VAP-GDGHaNoi
