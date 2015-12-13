@@ -1,4 +1,4 @@
-Đây là final project của tôi: Ứng dụng Android cơ bản Register to Learn English app
+Các bước sử dụng Ứng dụng Android cơ bản Register to Learn English app
 
 ##Bước 1:
 Điền đầy đủ thông tin của bạn trong giao diện và nhấn nút Đăng ký
