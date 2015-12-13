@@ -1,6 +1,6 @@
 **1. Tại sao cần sử dụng giấy phép?** 
 
-+ Khi phát triển một sản phầm, bạn muốn sản phẩm của mình được mọi người công nhận công sức của bạn, bạn nên sử dụng Giấy phép (License). Ngoài ra, có thể đăng ký sử dụng Bằng sáng chế để chứng minh sản phẩm thuộc "quyền sở hữu" của bạn (Bạn xem thêm [tại đây](https://github.com/vecon/vecon/wiki/B%E1%BA%B1ng-s%C3%A1ng-ch%E1%BA%BF-B%E1%BA%A3n-quy%E1%BB%81n-Gi%E1%BA%A5y-ph%C3%A9p) để phân biệt được Bằng sáng chế và Giấy phép). 
++ Khi phát triển một sản phầm, bạn muốn sản phẩm của mình được mọi người công nhận công sức của bạn, bạn nên sử dụng Giấy phép (License). Ngoài ra, có thể đăng ký sử dụng Bằng sáng chế để chứng minh sản phẩm thuộc "quyền sở hữu" của bạn (Bạn xem thêm [tại đây](https://github.com/trantrungnt/Final_Project/wiki/B%E1%BA%B1ng-s%C3%A1ng-ch%E1%BA%BF-B%E1%BA%A3n-quy%E1%BB%81n-Gi%E1%BA%A5y-ph%C3%A9p) để phân biệt được Bằng sáng chế và Giấy phép). 
 
 + Nội dung Giấy phép sẽ quy định rõ những điêu bạn muốn cho người khác biết khi dùng sản phẩm của mình. 
   
